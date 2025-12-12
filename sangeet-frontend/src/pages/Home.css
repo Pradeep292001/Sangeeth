@@ -1,0 +1,99 @@
+.home-container {
+    padding-bottom: 50px;
+}
+
+.home-content {
+    padding: 0 30px 30px 30px;
+}
+
+.greeting {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 24px;
+    color: white;
+}
+
+.top-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+    gap: 16px;
+    margin-bottom: 40px;
+}
+
+.top-card {
+    display: flex;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 6px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.top-card:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.top-card img {
+    height: 80px;
+    width: 80px;
+    object-fit: cover;
+    margin-right: 16px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+}
+
+.top-card span {
+    font-weight: 700;
+    font-size: 16px;
+    color: white;
+}
+
+.section-title {
+    font-size: 24px;
+    font-weight: 700;
+    color: white;
+    margin-bottom: 20px;
+    margin-top: 32px;
+}
+
+.shelf-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+.album-card {
+    background: #181818;
+    padding: 16px;
+    border-radius: 8px;
+    width: 180px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.album-card:hover {
+    background: #282828;
+}
+
+.album-card img {
+    width: 100%;
+    aspect-ratio: 1;
+    border-radius: 4px;
+    margin-bottom: 16px;
+    object-fit: cover;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+}
+
+.album-card strong {
+    display: block;
+    margin-bottom: 8px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.album-card p {
+    color: #b3b3b3;
+    font-size: 14px;
+    margin: 0;
+}

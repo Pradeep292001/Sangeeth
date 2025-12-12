@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Devulapalli Reddy Pradeep Reddy - Electronics & Communication Engineering Graduate, Java Full Stack Developer">
+    <meta name="keywords"
+        content="resume, portfolio, java developer, electronics engineer, deep learning, IoT, web development">
+    <title>Devulapalli Reddy Pradeep Reddy - Resume & Portfolio</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container container">
+            <a href="#home" class="nav-logo">Pradeep Reddy</a>
+
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li><a href="#" class="nav-link" id="logoutBtn" style="color: var(--color-accent-pink);">Logout</a></li>
+            </ul>
+
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <p class="hero-subtitle">Hello, I'm</p>
+                <h1 class="hero-title">
+                    <span id="typedText"></span>
+                </h1>
+                <p class="hero-description">
+                    B.Tech graduate in Electronics and Communication Engineering with a strong foundation in Core Java,
+                    object-oriented programming, and database concepts. Passionate about building modular, maintainable
+                    applications and solving real-world problems through technology.
+                </p>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="container">
+            <div class="section-title">
+                <h2>About Me</h2>
+            </div>
+            <div class="glass-card reveal">
+                <div
+                    style="display: grid; grid-template-columns: 1fr 2fr; gap: var(--spacing-lg); align-items: center;">
+                    <div>
+                        <img id="profileImage" src="" alt="Pradeep Reddy Profile"
+                            style="width: 100%; border-radius: 20px; border: 3px solid rgba(0, 212, 255, 0.3);">
+                    </div>
+                    <div>
+                        <h3>About Me</h3>
+                        <p>
+                            I am Devulapalli Reddy Pradeep Reddy, a B.Tech graduate in Electronics and Communication
+                            Engineering with a strong
+                            foundation in Core Java, object-oriented programming, and database concepts. Through my Java
+                            full stack internship at
+                            QSpiders, I gained hands-on experience in building modular, maintainable applications and
+                            improved my problem-solving
+                            skills by working with multithreading, exception handling, and data structures. I enjoy
+                            applying technology to real-world
+                            problems and continuously learning modern tools and platforms to grow as a developer.
+                        </p>
+                        <div style="margin-top: var(--spacing-md);">
+                            <strong style="color: var(--color-accent-cyan);">📧 Email:</strong>
+                            pradeepdevulapalli29@gmail.com<br>
+                            <strong style="color: var(--color-accent-cyan);">📱 Phone:</strong> +91 6281724612<br>
+                            <strong style="color: var(--color-accent-cyan);">💻 GitHub:</strong> <a
+                                href="https://github.com/Pradeep9865" target="_blank">github.com/Pradeep9865</a><br>
+                            <strong style="color: var(--color-accent-cyan);">🔗 LinkedIn:</strong> <a
+                                href="https://www.linkedin.com/in/pradeep-reddy-252311274"
+                                target="_blank">linkedin.com/in/pradeep-reddy-252311274</a><br>
+                            <strong style="color: var(--color-accent-cyan);">📍 Location:</strong> Andhra Pradesh,
+                            India<br>
+                            <strong style="color: var(--color-accent-cyan);">✅ Status:</strong> Open to opportunities
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <div class="container">
+            <div class="section-title">
+                <h2>Technical Skills</h2>
+            </div>
+            <div class="skills-grid">
+                <div class="glass-card skill-category reveal">
+                    <h3>💻 Programming</h3>
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>Core Java</span>
+                            <span>90%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-progress="90"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass-card skill-category reveal">
+                    <h3>🌐 Web Technologies</h3>
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>HTML</span>
+                            <span>85%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-progress="85"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass-card skill-category reveal">
+                    <h3>🗄️ Databases</h3>
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>MySQL</span>
+                            <span>80%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-progress="80"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass-card skill-category reveal">
+                    <h3>🛠️ Developer Tools</h3>
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>VS Code</span>
+                            <span>92%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-progress="92"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>Eclipse</span>
+                            <span>88%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-progress="88"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass-card skill-category reveal">
+                    <h3>📚 Concepts</h3>
+                    <div style="padding: var(--spacing-sm) 0;">
+                        <p style="margin-bottom: var(--spacing-xs); color: var(--color-text-secondary);">
+                            <strong style="color: var(--color-accent-cyan);">•</strong> Object-Oriented Programming
+                        </p>
+                        <p style="margin-bottom: var(--spacing-xs); color: var(--color-text-secondary);">
+                            <strong style="color: var(--color-accent-cyan);">•</strong> Data Structures
+                        </p>
+                        <p style="margin-bottom: var(--spacing-xs); color: var(--color-text-secondary);">
+                            <strong style="color: var(--color-accent-cyan);">•</strong> Multithreading
+                        </p>
+                        <p style="margin-bottom: var(--spacing-xs); color: var(--color-text-secondary);">
+                            <strong style="color: var(--color-accent-cyan);">•</strong> Exception Handling
+                        </p>
+                        <p style="margin-bottom: var(--spacing-xs); color: var(--color-text-secondary);">
+                            <strong style="color: var(--color-accent-cyan);">•</strong> File Handling
+                        </p>
+                    </div>
+                </div>
+
+                <div class="glass-card skill-category reveal">
+                    <h3>🎓 Certifications</h3>
+                    <div style="padding: var(--spacing-sm) 0;">
+                        <p style="margin-bottom: var(--spacing-sm); font-size: var(--font-size-xs);">
+                            <strong style="color: var(--color-accent-cyan);">✓</strong> Microsoft - Azure Fundamentals
+                            certification
+                        </p>
+                        <p style="margin-bottom: var(--spacing-sm); font-size: var(--font-size-xs);">
+                            <strong style="color: var(--color-accent-cyan);">✓</strong> Java full stack - internship
+                            from Qspiders Bangalore
+                        </p>
+                        <p style="margin-bottom: var(--spacing-sm); font-size: var(--font-size-xs);">
+                            <strong style="color: var(--color-accent-cyan);">✓</strong> NPTEL - Introduction to industry
+                            4.0 and Industrial IOT
+                        </p>
+                        <p style="margin-bottom: var(--spacing-sm); font-size: var(--font-size-xs);">
+                            <strong style="color: var(--color-accent-cyan);">✓</strong> CCNA - Indian Tech-keys,
+                            Banglore
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience">
+        <div class="container">
+            <div class="section-title">
+                <h2>Education & Experience</h2>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card">
+                        <div class="timeline-date">Sep 2023 - Oct 2023</div>
+                        <h3 class="timeline-title">Java full stack Internship from QSpiders</h3>
+                        <div class="timeline-company">QSpiders, Bangalore</div>
+                        <p>
+                            I gained hands-on experience in object-oriented programming (OOP), allowing for the creation
+                            of modular and
+                            maintainable code. I explored multithreading to enhance application performance by executing
+                            tasks concurrently.
+                            Additionally, My skills in exception handling improved application stability by effectively
+                            managing errors.
+                            I developed a strong understanding of data structures and file handling to optimize data
+                            manipulation.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card">
+                        <div class="timeline-date">2020 - 2024</div>
+                        <h3 class="timeline-title">B.Tech in Electronics and Communication Engineering</h3>
+                        <div class="timeline-company">Siddharth Institute of Engineering and Technology, Puttur</div>
+                        <p>
+                            CGPA: 7.32 - Focused on electronics, communication systems, and software development.
+                            Participated in various technical competitions and project exhibitions. Won 3rd prize at
+                            Code Vita
+                            and 2nd prize at Project Expo competitions.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card">
+                        <div class="timeline-date">2018 - 2020</div>
+                        <h3 class="timeline-title">Intermediate</h3>
+                        <div class="timeline-company">NRI Junior College, Tirupati</div>
+                        <p>
+                            CGPA: 7.11 - Completed intermediate education with focus on mathematics and sciences.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card">
+                        <div class="timeline-date">2017 - 2018</div>
+                        <h3 class="timeline-title">SSC</h3>
+                        <div class="timeline-company">BVM High School, Rayachoty</div>
+                        <p>
+                            CGPA: 8.8 - Completed high school education with strong academic performance.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <div class="container">
+            <div class="section-title">
+                <h2>Featured Projects</h2>
+            </div>
+            <div class="projects-grid">
+                <div class="glass-card project-card reveal">
+                    <img id="project1Image" src="" alt="Ultrasound Nerve Segmentation" class="project-image">
+                    <div class="project-overlay">
+                        <h3>Ultrasound Nerve Segmentation of Brachial Plexus Using Deep Learning Techniques</h3>
+                        <p>
+                            Led a Python-based project that analyzes the Brachial Plexus to reduce errors in diagnosing
+                            nerve-related blood clotting
+                            issues, improving accuracy and saving diagnosis time. As team leader, I designed and
+                            implemented the user interface, managed
+                            datasets, coordinated team tasks, and integrated feedback to optimize performance and
+                            reliability.
+                        </p>
+                        <p style="margin-top: var(--spacing-sm); font-size: var(--font-size-xs);">
+                            <strong style="color: var(--color-accent-cyan);">Technologies Used:</strong> Python, Deep
+                            Learning frameworks, Spinal Card analysis,
+                            At-om IDE for development<br>
+                            <strong style="color: var(--color-accent-cyan);">Key Responsibilities:</strong> Team
+                            leadership, UI/UX design, dataset management,
+                            performance optimization<br>
+                            <strong style="color: var(--color-accent-cyan);">Outcome:</strong> Enhanced diagnostic
+                            accuracy, reduced diagnosis time, improved
+                            patient outcomes through reliable assessments
+                        </p>
+                        <div class="project-tags">
+                            <span class="project-tag">Python</span>
+                            <span class="project-tag">Deep Learning</span>
+                            <span class="project-tag">Brachial Plexus</span>
+                            <span class="project-tag">Team Leadership</span>
+                            <span class="project-tag">UI Design</span>
+                            <span class="project-tag">Data Management</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass-card project-card reveal">
+                    <img id="project2Image" src="" alt="Arduino Smart Toll Gate" class="project-image">
+                    <div class="project-overlay">
+                        <h3>Arduino-Based Smart Toll Gate System</h3>
+                        <p>
+                            Built an automated toll gate system using Arduino, sensors, RFID technology, and a servo
+                            motor to detect vehicles,
+                            display toll amounts, and control gate movement. This project demonstrates effective
+                            integration of hardware and software
+                            to streamline toll collection and enable smoother vehicle flow.
+                        </p>
+                        <p style="margin-top: var(--spacing-sm); font-size: var(--font-size-xs);">
+                            <strong style="color: var(--color-accent-cyan);">Hardware Components:</strong> Arduino
+                            microcontroller, RFID reader,
+                            IR sensors, LCD display, servo motor<br>
+                            <strong style="color: var(--color-accent-cyan);">Key Features:</strong> Automated vehicle
+                            detection, RFID-based identification,
+                            real-time toll display, automatic gate control<br>
+                            <strong style="color: var(--color-accent-cyan);">Achievement:</strong> Won 2nd prize at
+                            Project Expo, SDTN Puttur -
+                            demonstrating exceptional IoT and hardware-software integration skills
+                        </p>
+                        <div class="project-tags">
+                            <span class="project-tag">Arduino</span>
+                            <span class="project-tag">RFID</span>
+                            <span class="project-tag">IoT</span>
+                            <span class="project-tag">Sensors</span>
+                            <span class="project-tag">Servo Motor</span>
+                            <span class="project-tag">Hardware Integration</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass-card project-card reveal">
+                    <img id="project3Image" src="" alt="Futuristic Resume Website" class="project-image">
+                    <div class="project-overlay">
+                        <h3>Futuristic Resume Website with Authentication</h3>
+                        <p>
+                            Developed a modern, futuristic single-page resume website featuring a complete
+                            authentication system with
+                            login/logout functionality. Built using vanilla HTML, CSS, and JavaScript with advanced
+                            design techniques
+                            including glassmorphism effects, smooth animations, gradient backgrounds, and responsive
+                            design. Implemented
+                            client-side session management using localStorage, dynamic typing effects, scroll-triggered
+                            animations, and
+                            interactive skill progress bars.
+                        </p>
+                        <p style="margin-top: var(--spacing-sm); font-size: var(--font-size-xs);">
+                            <strong style="color: var(--color-accent-cyan);">Technologies:</strong> HTML5, CSS3, Vanilla
+                            JavaScript<br>
+                            <strong style="color: var(--color-accent-cyan);">Design Features:</strong> Glassmorphism,
+                            gradient backgrounds, smooth animations,
+                            responsive layout<br>
+                            <strong style="color: var(--color-accent-cyan);">Functionality:</strong> Authentication
+                            system, dynamic typing effect, scroll animations,
+                            skill progress bars
+                        </p>
+                        <div class="project-tags">
+                            <span class="project-tag">HTML</span>
+                            <span class="project-tag">CSS</span>
+                            <span class="project-tag">JavaScript</span>
+                            <span class="project-tag">Glassmorphism</span>
+                            <span class="project-tag">Responsive Design</span>
+                            <span class="project-tag">Authentication</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass-card project-card reveal">
+                    <img id="project4Image" src="" alt="Achievements" class="project-image">
+                    <div class="project-overlay">
+                        <h3>Achievements & Recognition</h3>
+                        <p>
+                            <strong>🥉 Code Vita - 3rd Prize:</strong> Accomplished 3rd prize in Code Vita at SDTN
+                            Puttur, demonstrating
+                            proficiency in coding, showcasing competitiveness and workability in a challenging
+                            programming environment.<br><br>
+                            <strong>🥈 Project Expo - 2nd Prize:</strong> Awarded 2nd prize in the Project Expo at SDTN,
+                            Puttur for
+                            Arduino-Based Smart Toll Gate System, demonstrating exceptional skills in IoT, RFID
+                            technology, and
+                            hardware-software integration.
+                        </p>
+                        <div class="project-tags">
+                            <span class="project-tag">Competitive Programming</span>
+                            <span class="project-tag">Innovation</span>
+                            <span class="project-tag">Problem Solving</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container">
+            <div class="contact-content">
+                <div class="section-title">
+                    <h2>Let's Connect</h2>
+                </div>
+                <p class="reveal">
+                    I'm actively seeking opportunities in software development, IoT, and deep learning.
+                    Whether you have an internship, job opportunity, or collaboration idea, I'd love to connect!
+                </p>
+                <div class="social-links reveal">
+                    <a href="https://github.com/Pradeep9865" target="_blank" class="social-link" aria-label="GitHub">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                        </svg>
+                    </a>
+                    <a href="https://www.linkedin.com/in/pradeep-reddy-252311274" target="_blank" class="social-link"
+                        aria-label="LinkedIn">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+                        </svg>
+                    </a>
+                    <a href="tel:+916281724612" class="social-link" aria-label="Phone">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M20 22.621l-3.521-6.795c-.008.004-1.974.97-2.064 1.011-2.24 1.086-6.799-7.82-4.609-8.994l2.083-1.026-3.493-6.817-2.106 1.039c-7.202 3.755 4.233 25.982 11.6 22.615.121-.055 2.102-1.029 2.11-1.033z" />
+                        </svg>
+                    </a>
+                    <a href="mailto:pradeepdevulapalli29@gmail.com" class="social-link" aria-label="Email">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M0 3v18h24v-18h-24zm6.623 7.929l-4.623 5.712v-9.458l4.623 3.746zm-4.141-5.929h19.035l-9.517 7.713-9.518-7.713zm5.694 7.188l3.824 3.099 3.83-3.104 5.612 6.817h-18.779l5.513-6.812zm9.208-1.264l4.616-3.741v9.348l-4.616-5.607z" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
